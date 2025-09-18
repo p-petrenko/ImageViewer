@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.polinapetrenko.ImageViewer
+Exec=/usr/bin/ru.polinapetrenko.ImageViewer
+Name=ImageViewer
+Name[ru]=Шаблон
+
+[X-Application]
+Permissions=Pictures
+OrganizationName=ru.polinapetrenko
+ApplicationName=ImageViewer
+ExecDBus=/usr/bin/ru.polinapetrenko.ImageViewer
